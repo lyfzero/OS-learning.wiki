@@ -36,3 +36,25 @@ Welcome to the OS-rcore-learning wiki!
 
 ## 总结
 刚开始学习OS和rust，rust感觉上是融合了很多种语言的特性，发展出它独有的特别注重安全性和健壮性的各种规范，看起来发展前景应该会很不错，不过学习门槛开始曲线可能较陡，需要进一步强化理解。RISC-V刚学了一些比较基础性的内容。
+
+# 20200924
+## Rust学习
+
+学习内容：
+- Rust程序设计语言
+- Rustlings编程练习
+- 《Rust编程之道》
+
+已完成：
+- Rustlings题集大部分内容（除threads、conversions、generics、iterators）
+- Rust程序设计语言：错误处理、泛型、trait、测试、模块、智能指针
+
+待做：
+- Rust程序设计语言：并发、面向对象、模式匹配
+- 《Rust编程之道》所有权系统、结构化编程
+- Rustlings题集剩余内容
+- Learn Rust the Hard Way 编程练习15道+
+- leetcode练习（Rust）
+## 总结
+Rust的trait、错误处理、所有权系统等非常重要，还需进一步掌握。
+（前几天课程任务较多，学习时间较为零散，忘了记录下来。）
