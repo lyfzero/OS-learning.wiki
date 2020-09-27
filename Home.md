@@ -58,3 +58,21 @@ Welcome to the OS-rcore-learning wiki!
 ## 总结
 Rust的trait、错误处理、所有权系统等非常重要，还需进一步掌握。
 （前几天课程任务较多，学习时间较为零散，忘了记录下来。）
+
+# 20200926
+## Rust学习
+学习内容：
+- Rust程序设计语言
+- Rustlings编程练习
+- 《Rust编程之道》
+- learn rust the hard way编程练习
+
+已完成：
+- Rust程序设计语言：大部分已看完
+- Rustlings已做完
+- Learn Rust the Hard Way 编程练习10道
+
+待完成：
+- Learn Rust the Hard Way编程练习
+- Leetcode题目Rust语言编写10道 
+
