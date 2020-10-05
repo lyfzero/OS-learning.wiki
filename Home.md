@@ -17,6 +17,8 @@ Welcome to the OS-rcore-learning wiki!
 2. 多关注Rust社区
 3. 练习Rust编程题
 
+##
+
 笔记链接：
 - https://shimo.im/docs/Jwjw69Vykk9CcPWj/ 《rust程序设计语言》，可复制链接后用石墨文档 App 或小程序打开
 - https://shimo.im/docs/YdCyqprWtVVP8dYY/ 《rust编程之道笔记》，可复制链接后用石墨文档 App 或小程序打开
@@ -79,3 +81,9 @@ Rust的trait、错误处理、所有权系统等非常重要，还需进一步�
 # 20200930
 
 这几天复习考试，时间比较紧张，没有做太多相关内容。明天开始抓紧点。
+
+# 20201005
+
+linux系统更新的时候崩了，在重装系统。然而引导遇到了很多问题……
+该踩的坑还是得一个一个踩出来啊。
+任重而道远。
