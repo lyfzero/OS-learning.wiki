@@ -98,7 +98,7 @@ linux系统更新的时候崩了，在重装系统。然而引导遇到了很多
 ## task2：重做lab0
 
 跟着lab0的实验指导重新做了一遍，整理了其中遇到的一些操作系统、Rust、RISC-V相关的知识点和在实验中遇到的一些小问题。
-
+![runwell](https://raw.githubusercontent.com/lyfzero/OS-learning/master/rCore-labs/notes/imgs/lab0_notes_runwell.png)
 ## 本周安排（-10.12)：
 
 学习lab1-4相关内容并做完实验。
