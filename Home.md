@@ -97,8 +97,26 @@ linux系统更新的时候崩了，在重装系统。然而引导遇到了很多
 
 ## task2：重做lab0
 
-跟着lab0的实验指导重新做了一遍，整理了其中遇到的一些操作系统、Rust、RISC-V相关的知识点和在实验中遇到的一些小问题。
+跟着 lab0 的实验指导重新做了一遍，整理了其中遇到的一些操作系统、Rust、RISC-V相关的知识点和在实验中遇到的一些小问题。
 ![runwell](https://raw.githubusercontent.com/lyfzero/OS-learning/master/rCore-labs/notes/imgs/lab0_notes_runwell.png)
 ## 本周安排（-10.12)：
 
 学习lab1-4相关内容并做完实验。
+
+# 20201007
+
+## task1: lab1
+
+复习了操作系统有关中断的知识点，跟着 lab1 的实验指导做了一遍，完成了实验一的题目。笔记和试验记录在 notes 中。
+
+## task2：RISC-V
+
+做实验的时候发现 RISC-V 指令不是很熟悉，看了一下相关的内容（主要是熟悉指令和寄存器等）
+
+# 20201008
+
+## task1：lab2
+
+## task2：Rust
+
+## task3：RISC-V
